@@ -1,8 +1,8 @@
 using System;
 
-namespace Cad_Baia.Models
+namespace BaiaOvos.Models
 {
-    public class BaiaOvos
+    public class CadBaiaOvos 
     {
         public int Id { get; set; }
         public int Qtd_Ovos { get; set; }
