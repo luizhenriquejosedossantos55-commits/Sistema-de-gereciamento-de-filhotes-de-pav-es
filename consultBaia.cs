@@ -1,7 +1,8 @@
 using System;
 using Cad_Baia.Models;
 using Eclosao.Models;
-using BaiaOvos.Models;;
+using BaiaOvos.Models;
+;
 
 namespace ConsultBaia.Views
 
@@ -12,11 +13,9 @@ namespace ConsultBaia.Views
 
 
         public void ConsultBaia(int id)
-    {
-        Id = id;
+        {
+            Id = id;
+        }
+
     }
-
-    }    
-
-    
 }
